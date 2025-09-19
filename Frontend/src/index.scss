@@ -1,0 +1,30 @@
+@use 'colors';
+
+html,
+body {
+    font-family: 'Inter var', sans-serif;
+    color: colors.$darkgray;
+    background-color: colors.$lightgray;
+    font-size: 16px;
+}
+
+.border-rounded {
+    border-radius: 0.5rem;
+    border-color: #e5e7eb;
+    border-width: 1px;
+    box-shadow: none;
+}
+
+.custom-togglebutton-green {
+    .p-button {
+        border-color: colors.$green;
+        background-color: colors.$green;
+    }
+}
+.custom-togglebutton-red {
+    .p-button {
+        border-color: colors.$red;
+        background-color: colors.$red;
+        color: white;
+    }
+}

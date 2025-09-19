@@ -1,0 +1,9 @@
+@layer theme, base, primereact, utilities;
+
+@theme {
+    --color-primary: #3b82f6;
+}
+
+@import 'tailwindcss/theme' layer(theme);
+@import 'tailwindcss/preflight' layer(base);
+@import 'tailwindcss/utilities' layer(utilities);

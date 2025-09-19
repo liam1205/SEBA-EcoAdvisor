@@ -1,0 +1,37 @@
+$blue: #1551be;
+$lightblue: rgba(21, 81, 190, 0.15);
+$green: #60aa4d;
+$lightgreen: rgb(96, 170, 77, 0.15);
+$lightgray: #f9fafb;
+$gray: #e5e7eb;
+$darkgray: #4b5563;
+$red: #ea4335;
+$yellow: #fbbc05;
+
+.text-blue {
+    color: $blue;
+}
+.text-lightblue {
+    color: $lightblue;
+}
+.text-green {
+    color: $green;
+}
+.text-lightgreen {
+    color: $lightgreen;
+}
+.text-lightgray {
+    color: $lightgray;
+}
+.text-darkgray {
+    color: $darkgray;
+}
+.text-red {
+    color: $red;
+}
+.text-yellow {
+    color: $yellow;
+}
+.border-lightgray {
+    border: 1px solid $gray;
+}

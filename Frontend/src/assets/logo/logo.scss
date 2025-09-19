@@ -1,0 +1,8 @@
+@use '../../colors.scss';
+
+.logo {
+    color: colors.$green;
+    > svg > path {
+        fill: colors.$green;
+    }
+}
